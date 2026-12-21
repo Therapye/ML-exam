@@ -8,7 +8,7 @@
 
 ## Дані
 
-Це набір Dry Bean Dataset з [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/602/dry+bean+dataset) (Koklu і Özkan, 2020, ліцензія CC BY 4.0). Файл `data/dry_bean.csv` взято з репозиторію даних CMU Statistics, це копія того самого набору. Я перевірив, що в ній ті самі 13 611 рядків і стільки ж зерен кожного сорту, як в оригіналі.
+Це набір Dry Bean Dataset з [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/602/dry+bean+dataset). Файл `data/dry_bean.csv` взято з репозиторію даних CMU Statistics, це копія того самого набору. Я перевірив, що в ній ті самі 13 611 рядків і стільки ж зерен кожного сорту, як в оригіналі.
 
 У наборі 13 611 зерен, 16 ознак (12 розмірних і 4 ознаки форми) і 7 сортів (BARBUNYA, BOMBAY, CALI, DERMASON, HOROZ, SEKER, SIRA). Пропусків немає. Знайшлося 68 повністю однакових рядків, і я видалив їх ще до поділу, щоб одне й те саме зерно не опинилося водночас у train і test. Після цього лишилося 13 543 зерна.
 
